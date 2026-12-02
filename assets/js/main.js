@@ -91,6 +91,7 @@ const phrases = [
   'Prisma | PostgreSQL',
   'Playwright | Vitest',
   'Creator of Velkryon VTT',
+  'Tracking & SEO',
 ];
 
 let phraseIndex = 0;
@@ -231,15 +232,23 @@ const translations = {
     about_subtitle: 'Get to know my journey and professional experience',
     about_text1: "I'm a Full-Stack Developer with a degree in Systems Analysis and Development (FATEC), currently pursuing a postgraduate degree in Software Engineering with Applied AI (UNIPDS). I work with TypeScript, React 19, Next.js 16, Node.js, NestJS, Prisma and PostgreSQL, with automated testing in Playwright and Vitest.",
     about_text2: 'At Keys4Play, I built the database and the NestJS REST API for a digital games e-commerce and automated the catalog ingestion from an external database, cutting the project timeline from 12 to 4 months. At Biosanté, I built an internal platform and AI-powered automations (Claude Code) that more than doubled the development team\'s productivity.',
-    about_text3: 'Before coding full-time, I spent 8 years in infrastructure, technical support and teaching: I moved 270 employees to remote work without a single day of downtime and rebuilt a school\'s course curriculum, increasing sales by 22% and earning MEC accreditation.',
+    about_text3: 'I also have experience in infrastructure, technical support and teaching: I moved 270 employees to remote work without a single day of downtime and rebuilt a school\'s course curriculum, increasing sales by 22% and earning MEC accreditation.',
     stat_years: '+ Years in Tech',
-    stat_projects: '+ Projects Delivered',
-    stat_hours: '% Ahead of Schedule',
+    stat_projects: 'Projects',
+    stat_hours: '+ Course Hours',
     stat_companies: 'Companies',
 
     // Experience
     exp_title: 'Professional Experience',
     exp_subtitle: 'My journey in the tech industry',
+    exp0_role: 'Full-Stack Developer and Technical Support',
+    exp0_period: '2026 — Present',
+    exp0_desc: "I built the clinic's entire new system, from the website to internal management: reception, queue, exams, medical evaluation, occupational health program (PCMSO) and exam certificate (ASO) expiry alerts. I also provide technical support to the clinic.",
+    tag_diag: 'Diagnostics',
+    tag_service: 'Customer Service',
+    tag_net: 'TCP/IP Networks',
+    tag_servers: 'Servers',
+    tag_sec: 'Information Security',
     exp1_role: 'Full-Stack Web Developer',
     exp1_period: 'Feb 2026 — Oct 2026',
     exp1_desc: 'Built and maintained the e-commerce web applications and landing pages on both front-end and back-end, integrating payment gateways, tracking (Bemob), Shopify (GemPages), WordPress (Elementor) and automated deployment via Cloudflare. Replaced generic management tools with an internal platform integrated into the codebase and brought AI (Claude Code) into the workflow, more than doubling team productivity, eliminating sales-page delays and tracking event failures.',
@@ -289,7 +298,7 @@ const translations = {
     proj_velkryon_desc: 'Real-time multiplayer VTT (Virtual Tabletop) platform for RPG: 2D Canvas maps, 3D visualization, physics-based 3D dice, character sheet editor and map uploads to AWS S3, all synced via WebSockets.',
     proj_block_desc: 'Notion-inspired block-based rich-text editor in a monorepo (editor, API and web app). Slash commands, automatic offline saving and in-browser export to DOCX and PDF.',
     proj1_desc: 'Digital games, gift cards and DLC e-commerce. Database, documented REST API and automated catalog ingestion that cut the project timeline from 12 to 4 months.',
-    proj2_desc: 'Occupational Health & Safety (SST) and eSocial system for clinics: reception, triage and clinical exams, with E2E and API tests in Playwright.',
+    proj2_desc: 'Occupational Health & Safety (SST) system for clinics: reception, triage and clinical exams, with E2E and API tests in Playwright.',
     proj_canela_desc: 'Institutional website and specialty coffee e-commerce, with a filterable digital menu and a B2B area for office supply contracts. Custom pure-CSS design system.',
     proj_lepaiper_desc: 'ERP for stationery stores and local retail: POS with change, discounts and real-time stock, revenue dashboard, average ticket and ABC curve, with secure login via Auth.js.',
     proj_etarp_desc: 'Institutional website and industrial solutions catalog (labels, commercial automation and equipment rental), SEO-optimized for lead generation, with self-hosted fonts and zero CLS.',
